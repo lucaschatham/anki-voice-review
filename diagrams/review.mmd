@@ -1,0 +1,10 @@
+graph LR
+    D(Choose a deck) --> Q(Hear a due card)
+    Q --> A(Answer and rate)
+    A --> F(Check the answer)
+    F --> S(Anki schedules review)
+    S -->|Next card| Q
+    S -->|Review log| R(Review Heatmap add-on)
+    classDef default fill:#f2f6ff,color:#162848,stroke:#5271d7,stroke-width:1.5px
+    classDef report fill:#e2f8f2,color:#075547,stroke:#11a48a
+    class R report
